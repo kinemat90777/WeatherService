@@ -5,7 +5,6 @@
 class Weather
 {
 public:
-    // Поля класса
     std::string city;
     double lon;
     double lat;
@@ -14,9 +13,8 @@ public:
     double windSpeed;
     int clouds;
 
-    // Конструктор
     Weather(std::string city, double lon, double lat, double temperature,
-        std::string weather, double windSpeed, int clouds)
+            std::string weather, double windSpeed, int clouds)
     {
         this->city = city;
         this->lon = lon;
@@ -27,7 +25,6 @@ public:
         this->clouds = clouds;
     }
 
-    // Метод для вывода погоды
     void print() const
     {
         std::cout << "Город: " << city << std::endl;

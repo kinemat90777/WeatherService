@@ -1,5 +1,6 @@
 #pragma once
-#include "Weather.h"
+#include "WeatherService.h"
+#include <string>
 
 class Service
 {

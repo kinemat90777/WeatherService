@@ -5,3 +5,9 @@
 "*.obj" 
 .vs/ 
 *.user 
+"Debug/" 
+"x64/" 
+"*.obj" 
+"*.pdb" 
+"*.log" 
+"*.tlog/" 

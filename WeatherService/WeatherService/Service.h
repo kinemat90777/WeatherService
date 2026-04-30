@@ -1,6 +1,9 @@
 #pragma once
 #include "WeatherService.h"
+<<<<<<< HEAD
 #include <string>
+=======
+>>>>>>> feature-xml
 
 class Service
 {

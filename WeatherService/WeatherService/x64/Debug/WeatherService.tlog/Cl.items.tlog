@@ -1,2 +1,8 @@
 E:\WeatherService\WeatherService\WeatherService\JsonService.cpp;E:\WeatherService\WeatherService\WeatherService\x64\Debug\JsonService.obj
+<<<<<<< HEAD
 E:\WeatherService\WeatherService\WeatherService\WeatherService.cpp;E:\WeatherService\WeatherService\WeatherService\x64\Debug\WeatherService.obj
+=======
+E:\WeatherService\WeatherService\WeatherService\pugixml.cpp;E:\WeatherService\WeatherService\WeatherService\x64\Debug\pugixml.obj
+E:\WeatherService\WeatherService\WeatherService\WeatherService.cpp;E:\WeatherService\WeatherService\WeatherService\x64\Debug\WeatherService.obj
+E:\WeatherService\WeatherService\WeatherService\XmlService.cpp;E:\WeatherService\WeatherService\WeatherService\x64\Debug\XmlService.obj
+>>>>>>> feature-xml

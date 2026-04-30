@@ -7,7 +7,11 @@
       {
          "id":501,
          "main":"Rain",
+<<<<<<< HEAD
          "description":"дождь",
+=======
+         "description":"rain",
+>>>>>>> feature-xml
          "icon":"10d"
       }
    ],
@@ -42,6 +46,10 @@
    },
    "timezone":10800,
    "id":548408,
+<<<<<<< HEAD
    "name":"Киров",
+=======
+   "name":"Kirov",
+>>>>>>> feature-xml
    "cod":200
 }

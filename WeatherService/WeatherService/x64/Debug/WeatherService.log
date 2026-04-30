@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 ﻿  JsonService.cpp
   WeatherService.cpp
   Создание кода...
+=======
+﻿  WeatherService.cpp
+>>>>>>> feature-xml
   WeatherService.vcxproj -> E:\WeatherService\WeatherService\x64\Debug\WeatherService.exe

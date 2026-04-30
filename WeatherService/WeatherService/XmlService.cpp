@@ -1,5 +1,5 @@
 #include "XmlService.h"
-
+#include "WeatherService.h"
 Weather XmlService::getWeather(std::string s)
 {
     pugi::xml_document doc;
